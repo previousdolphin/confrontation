@@ -94,12 +94,37 @@ a {
     max-width: 18ch;
 }
 
+/* Media Elements */
 .hero-media {
     width: 100%;
     height: 70vh;
     border-top: var(--border);
     border-bottom: var(--border);
+    position: relative;
     overflow: hidden;
+    background-color: var(--fg);
+}
+
+.segment-media {
+    width: 100%;
+    height: 60vh;
+    position: relative;
+    overflow: hidden;
+    background-color: var(--fg);
+}
+
+/* 3D Container */
+.three-canvas-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    cursor: grab;
+}
+
+.three-canvas-container:active {
+    cursor: grabbing;
 }
 
 /* Story Segments */
@@ -159,31 +184,6 @@ a {
 .layout-full .segment-text p {
     font-size: clamp(2rem, 4vw, 4rem);
     line-height: 1.2;
-}
-
-/* Media Placeholders */
-.parallax-container {
-    overflow: hidden;
-    position: relative;
-    width: 100%;
-    height: 60vh;
-    background-color: var(--fg);
-}
-
-.media-placeholder {
-    position: absolute;
-    top: -10%;
-    left: 0;
-    width: 100%;
-    height: 120%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background-color: #111;
-    color: #fff;
-    font-size: 1rem;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
 }
 
 /* Manifesto Section */
